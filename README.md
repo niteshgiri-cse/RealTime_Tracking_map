@@ -1,73 +1,65 @@
-# React + TypeScript + Vite
+## 📝 Project Description
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This project is a 2D interactive map application built with React, TypeScript, Vite, and Leaflet.
+Currently, it allows users to view locations on a map, with plans to add real-time order tracking and advanced task management features in the future.  
 
-Currently, two official plugins are available:
+## 💻 Technologies Used
+- React – For building a dynamic interface
+- Vite – Fast, optimized development
+- Tailwind CSS v4 – Sleek, customizable design
+- Shadcn/UI Library – Clean and reusable components
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## ✨ Features & Improvements
 
-## React Compiler
+ Interactive Map – Browse locations and visualize data on a dynamic  map using Leaflet. (Currently implemented)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Real-time Order Tracking – Planned feature for future development.
 
-## Expanding the ESLint configuration
+Task Management API – Planned feature for future development.
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+Marker & Polygon Support – Planned feature for future development.
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+Responsive UI – Built with React and Tailwind CSS for seamless experience across devices.
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+## 🌍Why I Used Leaflet for Maps
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+I chose Leaflet as the mapping library for this project because it is one of the most lightweight, flexible, and beginner-friendly tools for building interactive maps on the web. Here are the main reasons:
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+🧰 Technical Stack
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+React – Build reusable, dynamic UI components.
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+TypeScript – Adds type safety and better tooling.
+
+Vite – Fast dev server and optimized builds.
+
+Tailwind CSS – Utility-first styling for responsive, clean design.
+
+Playwright – End-to-end testing across browsers.
+
+## 🛠️ Architecture of my project 
+src/
+├── components/
+
+│   ├── SearchBar.tsx
+
+│   ├── SearchPanel.tsx
+
+│   ├── LocationDetails.tsx
+
+│   ├── Instructions.tsx
+
+│   └── Map.tsx
+
+├── hooks/
+ 
+│   └── useMap.ts 
+
+├── types.ts
+
+├── LocationSearchMap.tsx
+
+└── main.tsx
+
+
+
